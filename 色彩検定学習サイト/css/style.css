@@ -1,0 +1,353 @@
+html{
+  font-size: 0.625rem;
+}
+
+body{
+  font-family: 'Zen Maru Gothic',sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.7;
+  letter-spacing: .1em;
+  color: #585858;
+  background-color: #fff;
+}
+
+li{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+  color: #585858;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  vertical-align: bottom;
+  border-style: none;
+}
+
+.wrapper{
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+
+h1{
+  font-family: 'Pacifico',cursive;
+  font-size: 4.8rem;
+  color: #7dc572;
+}
+
+h2{
+  font-family: 'Zen Maru Gothic',sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #585858;
+  margin-bottom: 24px;
+}
+
+
+.title{
+  text-align: center;
+  margin-bottom: 5rem;
+  
+  position: relative;
+  
+  text-transform: uppercase;
+}
+
+.title::before{
+  content: attr(header-ja);
+  
+  font-family: 'Zen Maru Gothic',sans-serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  
+  position: absolute;
+  bottom: -20%;
+  left: 50%;
+  transform: translateX(-50%)
+}
+
+/*--------------------------------
+ヘッダー
+---------------------------------*/
+header:not(.header-1){
+  background-color: #e0f3dd;
+}
+
+.header-nav{
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.header-nav ul{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6rem;
+  margin: 1.5rem 3rem;
+}
+
+.logo{
+  font-size: 1.7rem;
+  font-weight: 400;
+  margin: 1.5rem 5rem;
+
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+/*--------------------------------
+ファーストビュー
+---------------------------------*/
+
+.fv{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.fv img{
+  width: 100%;
+  height: auto;
+}
+
+
+/*--------------------------------
+このサイトについて
+---------------------------------*/
+.about{
+  margin-top: 250px;
+}
+
+.about>p{
+  padding-top: 40px;
+  width: 67%;
+  margin: 0 auto;
+  line-height: 2.5;
+}
+
+/*--------------------------------
+メニュー
+---------------------------------*/
+.menu{
+  margin-top: 250px;
+}
+
+.method,.review,.episode,.question{
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.method{
+  margin-top: 150px;
+}
+
+.review,.episode,.question{
+  margin-top: 350px;
+}
+
+
+.column-b{
+  width: 50%;
+}
+
+.column-b img{
+  border-radius: 20px;
+}
+
+.column-s{
+  padding: 0 40px;
+  width: 40%;
+  display: flex;
+  flex-direction: column;   
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-m,.btn-r,.btn-e,.btn-q{
+  margin-top: 60px;
+  width: 250px;
+  height: 35px;
+  padding: 4px 75px;
+  text-align: center;
+
+  border-radius: 100vh;
+}
+
+.btn-m{
+  background-color: #ffdaed;
+}
+
+.btn-r{
+  background-color: #eddaff;
+}
+
+.btn-e{
+  background-color: #ffffcc;
+}
+
+.btn-q{
+  background-color: #dae4ff;
+}
+
+
+/*--------------------------------
+フッター
+---------------------------------*/
+
+.footer{
+  background-color: #e0f3dd;
+}
+
+.footer-header{
+  vertical-align: bottom;
+}
+
+.footer-nav{
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-nav nav ul{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6rem;
+  margin: 1.5rem 3rem;
+}
+
+footer>p{
+  text-align: center;
+  background-color: #7dc572;
+  color: #fff;
+}
+
+
+/*--------------------------------
+各ページの説明欄
+---------------------------------*/
+.intro{
+  margin-top: 100px;
+}
+
+.intro>p{
+  padding-top: 40px;
+  width: 67%;
+  margin: 0 auto;
+  line-height: 2.5;
+}
+
+
+/*--------------------------------
+コンテンツ
+---------------------------------*/
+
+.contents{
+  margin-top: 250px;
+}
+
+.contents-nav ,.next{
+  padding-top: 40px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+}
+
+.contents-nav ul{    
+  display: flex;
+  flex-direction: column;   
+  justify-content: center;  
+  align-items: left;
+}
+
+.contents-nav li {
+  margin-bottom: 2rem;
+}
+
+.contents-nav a {
+  transition: 0.3s;
+}
+
+.contents-nav a:hover {
+  color: #b3e1ac;
+}
+
+
+/*--------------------------------
+内容
+---------------------------------*/
+
+.article>img{
+  vertical-align: bottom;
+}
+
+.article-method{
+  background-color: #ffdaed;
+}
+
+.article-review{
+  background-color: #eddaff;
+}
+
+.article-episode{
+  background-color: #ffffcc;
+}
+
+.article-block{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  max-width: 800px;
+
+  margin: 0px auto;
+  padding: 0 70px;
+  background-color: #fff;
+
+  border-radius: 20px;
+}
+
+.article-title,.contents-title,.next{
+  font-size: 2rem;
+  font-weight: 700;
+  margin-top: 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.number{
+  font-size: 4rem;
+  font-family: 'Pacifico', cursive;
+  color: #e0f3dd;
+  line-height: 1.2;
+  margin-right: 2rem;
+
+}
+
+.oneblock{
+  padding-bottom: 200px;
+}
+.block{
+  margin: 50px;
+}
+
+/*--------------------------------
+つぎへ
+---------------------------------*/
+
+
+.next a:hover {
+  color: #b3e1ac;
+}
